@@ -48,7 +48,7 @@ function defaultMeal() {
 function takenFor(rec) { return new Set(rec ? rec.taken : S.supps.filter(x => x.daily !== false).map(x => x.id)); }
 const SUPP_NUTRIENTS = [
   ['vitD_ug', 'Vitamin D', 'µg'], ['vitK2_ug', 'Vitamin K2', 'µg'], ['vitC_mg', 'Vitamin C', 'mg'], ['zinc_mg', 'Zink', 'mg'],
-  ['epa_mg', 'EPA', 'mg'], ['dha_mg', 'DHA', 'mg'], ['vitE_mg', 'Vitamin E', 'mg'], ['creatine_g', 'Kreatin', 'g'],
+  ['epa_mg', 'EPA', 'mg'], ['dha_mg', 'DHA', 'mg'], ['vitE_mg', 'Vitamin E', 'mg'], ['creatine_g', 'Kreatin', 'g'], ['magnesium_mg', 'Magnesium', 'mg'],
 ];
 
 // ---------- Datenbank ----------

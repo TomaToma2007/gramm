@@ -1,5 +1,5 @@
 // Speichert die App-Dateien, damit Gramm auch offline startet.
-const CACHE = 'gramm-v15';
+const CACHE = 'gramm-v16';
 const FILES = ['./', 'index.html', 'app.js', 'styles.css', 'manifest.webmanifest', 'icon.svg', 'icon-192.png', 'icon-512.png', 'foods-de.js', 'ean.js'];
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(FILES)).then(() => self.skipWaiting()));
